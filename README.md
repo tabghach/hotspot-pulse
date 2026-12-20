@@ -1,7 +1,7 @@
 # HotSpot Pulse — 热点流量预测与情绪分析系统
 
 [![CI](https://github.com/wilberforce1900/hotspot-pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/wilberforce1900/hotspot-pulse/actions/workflows/ci.yml)
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 输入一个话题 tag，输出关联话题网络、短期增长预测（含置信区间）、情绪分布、
 区域热度，并渲染热力网图。**纯 Python 标准库、零第三方依赖**，离线 MOCK 即可
